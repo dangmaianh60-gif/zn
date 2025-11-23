@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Nguyên tố Zinc (Zn)</title>
+<style>
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:linear-gradient(135deg,#0a1a2f,#123456,#346789,#2f1a4a);
+    background-size:300% 300%;
+    animation:gradientMove 12s ease infinite;
+    color:white;
+    padding-bottom:50px;
+}
+@keyframes gradientMove{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+h1{
+    text-align:center;
+    margin-top:30px;
+    font-size:40px;
+    text-shadow:0 0 15px #00eaff;
+}
+.card{
+    width:90%;
+    max-width:900px;
+    margin:20px auto;
+    padding:20px;
+    border-radius:15px;
+    background:rgba(255,255,255,0.08);
+    box-shadow:0 0 20px rgba(0,255,255,0.2);
+    backdrop-filter:blur(10px);
+}
+.section-title{
+    font-size:26px;
+    margin-bottom:10px;
+    color:#7ae2ff;
+    text-shadow:0 0 8px cyan;
+}
+.atom-container{
+    display:flex;
+    justify-content:center;
+    margin-top:20px;
+}
+.atom{
+    position:relative;
+    width:500px;
+    height:500px;
+}
+.nucleus{
+    position:absolute;
+    width:140px;
+    height:140px;
+    background:#7ec0ee;
+    color:black;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    font-weight:bold;
+    font-size:22px;
+    box-shadow:0 0 25px #a0d8ff;
+}
+.orbit{
+    position:absolute;
+    border:2px solid rgba(255,255,255,0.3);
+    border-radius:50%;
+    animation:rotate linear infinite;
+}
+.electron{
+    width:16px;
+    height:16px;
+    background:#00eaff;
+    border-radius:50%;
+    position:absolute;
+    top:-8px;
+    left:50%;
+    transform:translateX(-50%);
+    box-shadow:0 0 10px #00ffff;
+}
+@keyframes rotate{
+    from{transform:rotate(0deg);}
+    to{transform:rotate(360deg);}
+}
+.orbit.k{width:150px;height:150px;top:175px;left:175px;animation-duration:3s;}
+.orbit.l{width:230px;height:230px;top:135px;left:135px;animation-duration:5s;}
+.orbit.m{width:310px;height:310px;top:95px;left:95px;animation-duration:7s;}
+</style>
+</head>
+<body>
+
+<h1>Nguyên tố Zinc (Zn)</h1>
+
+<div class="card">
+<div class="section-title">Thông tin cơ bản</div>
+<p><b>Kí hiệu:</b> Zn</p>
+<p><b>Tên tiếng Việt:</b> Kẽm</p>
+<p><b>Tên tiếng Anh:</b> Zinc</p>
+<p><b>Phiên âm:</b> /zɪŋk/</p>
+<p><b>Số hiệu nguyên tử:</b> 30</p>
+<p><b>Nguyên tử khối:</b> 65.38</p>
+<p><b>Độ âm điện:</b> 1.65</p>
+<p><b>Nhóm:</b> IIB</p>
+<p><b>Chu kì:</b> 4</p>
+<p><b>Cấu hình electron:</b> [Ar] 3d¹⁰ 4s²</p>
+<p><b>Số oxi hóa:</b> +2</p>
+</div>
+
+<div class="card">
+<div class="section-title">Phát âm</div>
+<button onclick="speak('Zinc','en-GB')">Anh - UK</button>
+<button onclick="speak('Zinc','en-US')">Anh - US</button>
+<button onclick="speak('Kẽm','vi-VN')">Tiếng Việt</button>
+</div>
+
+<script>
+function speak(text,lang){let u=new SpeechSynthesisUtterance(text);u.lang=lang;speechSynthesis.speak(u);}
+</script>
+
+<div class="card">
+<div class="section-title">Mô hình nguyên tử — Electron động</div>
+
+<div class="atom-container">
+<div class="atom">
+
+<div class="nucleus">Zn<br>Z=30</div>
+
+<!-- K -->
+<div class="orbit k">
+<div class="electron"></div>
+<div class="electron" style="transform:rotate(180deg) translateX(75px);"></div>
+</div>
+
+<!-- L -->
+<div class="orbit l">
+<script>
+let L=document.currentScript.parentNode;
+for(let i=0;i<8;i++){
+    let e=document.createElement("div");
+    e.className="electron";
+    e.style.transform=`rotate(${i*45}deg) translateX(115px)`;
+    L.appendChild(e);
+}
+</script>
+</div>
+
+<!-- M (18 electron) -->
+<div class="orbit m">
+<script>
+let M=document.currentScript.parentNode;
+for(let i=0;i<18;i++){
+    let e=document.createElement("div");
+    e.className="electron";
+    e.style.transform=`rotate(${i*20}deg) translateX(155px)`;
+    M.appendChild(e);
+}
+</script>
+</div>
+
+</div>
+</div>
+</div>
+
+<div class="card">
+<div class="section-title">Tính chất vật lí</div>
+<ul>
+<li>Kim loại màu lam nhạt, giòn ở nhiệt độ thường.</li>
+<li>Nóng chảy: 419.5°C</li>
+<li>Sôi: 907°C</li>
+<li>Mật độ: 7.14 g/cm³</li>
+</ul>
+</div>
+
+<div class="card">
+<div class="section-title">Tính chất hóa học</div>
+<ul>
+<li>Dễ bị oxi hóa thành ZnO.</li>
+<li>Tác dụng với axit loãng: tạo muối Zn²⁺.</li>
+<li>Zn hoạt động mạnh hơn Fe, Cu.</li>
+<li>PTHH: Zn + 2HCl → ZnCl₂ + H₂</li>
+</ul>
+</div>
+
+<div class="card">
+<div class="section-title">Ứng dụng</div>
+<ul>
+<li>Mạ kẽm chống gỉ thép.</li>
+<li>Sản xuất pin Zn–C, Zn–MnO₂.</li>
+<li>Hợp kim đồng thau (Cu + Zn).</li>
+</ul>
+</div>
+
+<div class="card">
+<div class="section-title">Phương trình hóa học minh họa</div>
+<ul>
+<li>Zn + S → ZnS</li>
+<li>2Zn + O₂ → 2ZnO</li>
+<li>Zn + CuSO₄ → ZnSO₄ + Cu</li>
+<li>Zn + 2HCl → ZnCl₂ + H₂</li>
+</ul>
+</div>
+
+</body>
+</html>
